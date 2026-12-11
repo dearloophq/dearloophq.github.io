@@ -1,6 +1,6 @@
 # Terms of use
 
-_Last updated 16 November 2026_
+_Last updated 4 December 2026_
 
 These terms are the agreement between you and the Dearloop team for using Dearloop. Please read them; they're short.
 
@@ -26,7 +26,7 @@ Plus is an optional subscription sold through the App Store or Google Play. Pric
 
 ## Optional videos
 
-In the free version, a world without Dearloop Plus shows a full-screen ad when you open it (not when you open Dearloop from a notification, a widget or a link). You can also choose to watch a short video to get Stardust, a pet snack or soap, or watch three short videos for more question cards for the day (the free version includes a number of question cards each day, shared by every deck). The reward is given once our server has confirmed the video with Google, only for videos watched to the end, and there are limits against automated use that we may change. Test versions of the app show Google's test videos. Videos are never required to talk to your partner. Dearloop Plus never needs a video: it has unlimited question cards, no ad when you open your world, and no ads unless you choose to watch one, for the same rewards.
+In the free version, a world without Dearloop Plus shows a full-screen ad when you open it (not when you open Dearloop from a notification, a widget or a link). You can also choose to watch a short video to get Stardust, pet snacks or soap, or watch three short videos for more question cards for the day (the free version includes a number of question cards each day, shared by every deck) or for a shorter wait while an egg warms. The reward is given once our server has confirmed the video with Google, only for videos watched to the end, and there are limits that we may change (for example, Stardust videos rest for a few hours after several in a row, and limits against automated use). Test versions of the app show Google's test videos. Videos are never required to talk to your partner. Dearloop Plus never needs a video: it has unlimited question cards, no ad when you open your world, and no ads unless you choose to watch one, for the same rewards.
 
 ## The service
 
